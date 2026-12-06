@@ -54,7 +54,7 @@ export default function BannerCarousel() {
   return (
     <section className="relative overflow-hidden mx-auto max-w-7xl">
       {/* Carousel */}
-      <div className="relative aspect-[19/6] min-h-[260px] w-full sm:min-h-[350px] lg:min-h-0">
+      <div className="relative aspect-[19/6] min-h-[200px] w-full sm:min-h-[350px] lg:min-h-0">
         {banners.map((banner, index) => (
           <div
             key={banner.id}

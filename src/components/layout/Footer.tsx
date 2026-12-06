@@ -17,7 +17,7 @@ import {
 
 const quickLinks = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "#" },
+  { label: "About Us", href: "/about" },
   { label: "Our Courses", href: "#" },
   { label: "Latest Lectures", href: "#" },
   { label: "Results", href: "#" },

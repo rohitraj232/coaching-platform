@@ -39,7 +39,7 @@ const courseResources = [
 
 const navLinks = [
   { label: "Home", href: "/", icon: Home },
-  { label: "About", href: "#", icon: Info },
+  { label: "About", href: "/about", icon: Info },
   { label: "Results", href: "#", icon: Trophy },
   { label: "Careers", href: "/careers", icon: Phone },
   { label: "Contact Us", href: "/contact", icon: Phone },
