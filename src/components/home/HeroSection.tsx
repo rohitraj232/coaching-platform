@@ -48,7 +48,7 @@ const floatingCards = [
   },
   {
     title: "CBSE Board",
-    value: "Classes 8–12",
+    value: "Classes 1–12",
     icon: BookOpen,
     position: "right-0 top-[18%]",
     color: "text-emerald-700",
@@ -56,7 +56,7 @@ const floatingCards = [
   },
   {
     title: "BSEB Board",
-    value: "Classes 8–12",
+    value: "Classes 1–12",
     icon: FileText,
     position: "left-0 top-[48%]",
     color: "text-orange-700",
@@ -96,7 +96,7 @@ export default function HeroSection() {
           </h1>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-600 sm:mt-6 sm:text-base sm:leading-8 md:text-lg lg:mx-0">
-            Your trusted coaching destination for Classes 8 to 12.
+            Your trusted coaching destination for Classes 1 to 12.
             Learn from expert teachers, access quality study materials,
             watch video lectures, and prepare confidently for your exams.
           </p>
