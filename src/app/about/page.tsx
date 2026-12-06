@@ -91,7 +91,7 @@ export default function AboutPage() {
                                 </span>
                             </h1>
 
-                            <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
+                            <p className="mt-6 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
                                 At Accelerate Academy, we believe every student
                                 has the potential to succeed. Our mission is to
                                 provide quality education, expert guidance, and
@@ -224,7 +224,7 @@ export default function AboutPage() {
                                     Education Is The Foundation Of Every Success Story.
                                 </h3>
 
-                                <p className="mt-5 leading-8 text-white/75">
+                                <p className="mt-5 leading-7 text-white/75">
                                     We focus on creating an environment where
                                     students feel confident to ask questions,
                                     explore new ideas, and develop the skills
@@ -252,7 +252,7 @@ export default function AboutPage() {
                                 Through Education
                             </h2>
 
-                            <p className="mt-6 leading-8 text-slate-600">
+                            <p className="mt-6 leading-7 text-slate-600">
                                 Accelerate Academy is committed to making
                                 quality education accessible and meaningful
                                 for every student. We understand that every
@@ -261,7 +261,7 @@ export default function AboutPage() {
                                 preparation, and continuous improvement.
                             </p>
 
-                            <p className="mt-4 leading-8 text-slate-600">
+                            <p className="mt-4 leading-7 text-slate-600">
                                 From school academics to competitive
                                 examinations, we aim to guide students at
                                 every step of their educational journey with
@@ -299,7 +299,7 @@ export default function AboutPage() {
                                     Our Mission
                                 </h3>
 
-                                <p className="mt-4 leading-8 text-slate-600">
+                                <p className="mt-4 leading-7 text-slate-600">
                                     To provide high-quality, student-centered
                                     education through expert teaching,
                                     structured learning, and continuous
@@ -319,7 +319,7 @@ export default function AboutPage() {
                                     Our Vision
                                 </h3>
 
-                                <p className="mt-4 leading-8 text-slate-600">
+                                <p className="mt-4 leading-7 text-slate-600">
                                     To become a trusted learning destination
                                     where every student gets the opportunity,
                                     guidance, and resources to succeed
@@ -392,7 +392,7 @@ export default function AboutPage() {
                                 <span className="text-[#b31012]"> Succeed</span>
                             </h2>
 
-                            <p className="mt-5 leading-8 text-slate-600">
+                            <p className="mt-5 leading-7 text-slate-600">
                                 We are committed to supporting students with
                                 the right learning resources and guidance
                                 throughout their academic journey.
@@ -422,7 +422,7 @@ export default function AboutPage() {
                                 Every Student Deserves The Opportunity To Shine.
                             </h3>
 
-                            <p className="mt-5 leading-8 text-white/75">
+                            <p className="mt-5 leading-7 text-white/75">
                                 With the right guidance, consistent effort,
                                 and a positive learning environment, every
                                 student can take meaningful steps towards

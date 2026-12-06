@@ -68,7 +68,7 @@ export default function ComingSoon() {
         </h1>
 
         {/* Description */}
-        <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-500 sm:text-lg">
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-500 sm:text-lg">
           We are working behind the scenes to bring you
           an amazing learning experience. This page is
           currently under development, but exciting

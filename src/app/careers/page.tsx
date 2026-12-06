@@ -209,7 +209,7 @@ export default function CareersPage() {
                             </span>
                         </h1>
 
-                        <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+                        <p className="mt-6 max-w-xl text-base leading-7 text-slate-300 sm:text-lg">
                             Join Accelerate Academy as a teacher and make a meaningful
                             difference in students lives. Whether you are a fresher or
                             an experienced educator, we welcome passionate teachers.

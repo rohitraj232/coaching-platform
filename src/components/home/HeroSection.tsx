@@ -95,7 +95,7 @@ export default function HeroSection() {
             </span>
           </h1>
 
-          <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-600 sm:mt-6 sm:text-base sm:leading-8 md:text-lg lg:mx-0">
+          <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-slate-600 sm:mt-6 sm:text-base sm:leading-7 md:text-lg lg:mx-0">
             Your trusted coaching destination for Classes 1 to 12.
             Learn from expert teachers, access quality study materials,
             watch video lectures, and prepare confidently for your exams.

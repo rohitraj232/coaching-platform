@@ -107,7 +107,7 @@ ${message}`;
                                 </span>
                             </h1>
 
-                            <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+                            <p className="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
                                 Have questions about our courses, admissions, or learning
                                 programs? Our team is here to help you take the next step
                                 towards your academic goals.
@@ -200,7 +200,7 @@ ${message}`;
                             </span>
                         </h2>
 
-                        <p className="mt-5 leading-8 text-slate-600">
+                        <p className="mt-5 leading-7 text-slate-600">
                             Whether you need guidance choosing the right course or want
                             to know more about our learning programs, just send us a
                             message. We'll be happy to assist you.
