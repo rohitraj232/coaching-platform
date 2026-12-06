@@ -51,7 +51,7 @@ export default function StudentHeader({
         <button
           type="button"
           onClick={onMenuClick}
-          className="rounded-lg p-2 text-gray-600 transition hover:bg-gray-100 md:hidden"
+          className="rounded-lg p-2 text-gray-600 transition hover:bg-gray-100 lg:hidden"
           aria-label="Toggle sidebar"
         >
           <FiMenu size={23} />

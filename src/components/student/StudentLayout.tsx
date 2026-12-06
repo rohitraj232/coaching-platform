@@ -24,7 +24,7 @@ export default function StudentLayout({
             <div className="flex min-h-screen">
 
                 {/* Desktop Sidebar */}
-                <div className="hidden w-[270px] shrink-0 md:block fixed inset-y-0 left-0 z-50">
+                <div className="hidden w-[270px] shrink-0 lg:block fixed inset-y-0 left-0 z-50">
                     <StudentSidebar />
                 </div>
 
@@ -44,7 +44,7 @@ export default function StudentLayout({
 
             {/* Mobile Sidebar Drawer */}
             {mobileSidebarOpen && (
-                <div className="fixed inset-0 z-50 md:hidden">
+                <div className="fixed inset-0 z-50 lg:hidden">
 
                     {/* Overlay */}
                     <button
