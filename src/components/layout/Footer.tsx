@@ -35,12 +35,12 @@ const courses = [
 const socialLinks = [
   {
     label: "Facebook",
-    href: "#",
+    href: "https://www.facebook.com/share/1EM5MJ5F3v/",
     icon: FaFacebookF,
   },
   {
     label: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/accelerate.academy?gwpx=ejNuOHp1NW5tNjNn",
     icon: FaInstagram,
   },
   {

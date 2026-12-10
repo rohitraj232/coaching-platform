@@ -235,8 +235,8 @@ ${message}`;
 
                             <div className="mt-4 flex gap-3">
                                 {[
-                                    { icon: FaFacebookF, href: "#", label: "Facebook" },
-                                    { icon: FaInstagram, href: "#", label: "Instagram" },
+                                    { icon: FaFacebookF, href: "https://www.facebook.com/share/1EM5MJ5F3v/", label: "Facebook" },
+                                    { icon: FaInstagram, href: "https://www.instagram.com/accelerate.academy?gwpx=ejNuOHp1NW5tNjNn", label: "Instagram" },
                                     // { icon: FaLinkedinIn, href: "#", label: "LinkedIn" },
                                     { icon: FaYoutube, href: "https://www.youtube.com/@AccelerateAcademy2.0", label: "Youtube" },
                                 ].map((social) => {
