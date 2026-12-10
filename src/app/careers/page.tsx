@@ -161,20 +161,20 @@ export default function CareersPage() {
         const message = formData.get("message");
 
         const whatsappMessage = `
-            Hello Accelerate Academy!
+Hello Accelerate Academy!
 
-            I want to apply for a teaching position.
+I want to apply for a teaching position.
 
-            Name: ${name}
-            Phone: ${phone}
-            Email: ${email}
-            Position: ${selectedPosition}
-            Board: ${selectedBoard}
-            Qualification: ${qualification}
-            Experience: ${experience}
-            Preferred Subject: ${subject}
-            Message: ${message}
-        `;
+Name: ${name}
+Phone: ${phone}
+Email: ${email}
+Position: ${selectedPosition}
+Board: ${selectedBoard}
+Qualification: ${qualification}
+Experience: ${experience}
+Preferred Subject: ${subject}
+Message: ${message}
+`;
 
         window.open(
             `https://wa.me/917974393519?text=${encodeURIComponent(whatsappMessage)}`,

@@ -14,7 +14,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Accelerate Academy | Siwan (Bihar)",
-  description: "Best Coaching in Siwan. Accelerate Academy Provides the best quality education for 6th to 12th grade students. We Provide with exclusive learning content for mathematics and science.",
+  description: "Best Coaching in Siwan. Accelerate Academy Provides the best quality education for 1st to 12th grade students. We Provide with exclusive learning content for mathematics and science.",
 };
 
 export default function RootLayout({
